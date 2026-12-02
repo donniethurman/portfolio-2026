@@ -30,12 +30,40 @@
   margin: 1rem auto 0;
 }
 
+.contact-icons > a {
+  display: grid;
+  place-items: center;
+}
+
+.contact-icons > a,
+.contact-icons > svg {
+  transition: transform 180ms ease;
+}
+
+.contact-icons > a:hover,
+.contact-icons > a:focus-visible,
+.contact-icons > svg:hover {
+  transform: translateY(-0.2rem) scale(1.05);
+}
+
+.contact-icons > a:focus-visible svg {
+  outline: 3px solid #666;
+  outline-offset: 3px;
+}
+
 .contact-icons svg {
   display: block;
   width: 100%;
   max-width: 10.3125rem;
   height: auto;
   justify-self: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-icons > a,
+  .contact-icons > svg {
+    transition: none;
+  }
 }
 
 @media (max-width: 480px) {
