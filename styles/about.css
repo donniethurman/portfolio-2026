@@ -1,0 +1,127 @@
+body {
+  background-color: #f9f6f2;
+  color: #171717;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.about-page {
+  width: min(100% - 3rem, 1200px);
+  margin: 0 auto;
+  padding-bottom: 4rem;
+}
+
+.about-title {
+  margin: 1.25rem 0 2.5rem;
+  color: #29468f;
+  font-family: "Aboreto", Georgia, serif;
+  font-size: clamp(6rem, 24vw, 14rem);
+  font-weight: 400;
+  line-height: 1;
+  text-align: center;
+}
+
+.about-intro,
+.about-story {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.65fr);
+  align-items: start;
+  gap: 1.65rem;
+}
+
+.about-portrait {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 1rem;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-intro-copy,
+.about-story-copy {
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+.about-intro-copy p,
+.about-story-copy p {
+  margin: 0 0 1.25rem;
+}
+
+.about-more-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  margin: 1rem auto 2.25rem;
+  color: #171717;
+  font-family: "Aboreto", Georgia, serif;
+  font-size: 1rem;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.about-more-link span {
+  font-family: Arial, sans-serif;
+  font-size: 1.5rem;
+}
+
+.about-divider {
+  height: 0;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid #8e8a84;
+}
+
+.about-story {
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.65fr);
+  padding-top: 3rem;
+  scroll-margin-top: 7rem;
+}
+
+.about-image-placeholder {
+  min-height: 49rem;
+  border-radius: 1rem;
+  background-color: #d9d9d9;
+}
+
+.about-story-copy h2 {
+  margin: 0 0 1.5rem;
+  font-family: "Aboreto", Georgia, serif;
+  font-size: clamp(2rem, 4.5vw, 3.8rem);
+  font-weight: 400;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+@media (max-width: 700px) {
+  .about-page {
+    width: calc(100% - 2rem);
+  }
+
+  .about-title {
+    margin: 2rem 0 1.5rem;
+    font-size: clamp(5rem, 22vw, 8rem);
+  }
+
+  .about-intro,
+  .about-story {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .about-portrait {
+    width: min(72vw, 22rem);
+    justify-self: center;
+  }
+
+  .about-image-placeholder {
+    width: min(100%, 22rem);
+    min-height: 24rem;
+    justify-self: center;
+  }
+
+  .about-story-copy h2 {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+}
