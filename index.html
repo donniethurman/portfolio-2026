@@ -29,9 +29,17 @@
 
             <div class="hero-showcase">
                 <a class="hero-card hero-card--contact" href="contact.html#contact">Contact</a>
-                <figure class="hero-portrait">
-                    <img src="images/IMG_4693.JPG" alt="Donnie Thurman">
-                </figure>
+                <div class="hero-portrait">
+                    <div class="hero-portrait__inner">
+                        <button class="hero-portrait__face hero-portrait__front" type="button" aria-label="Flip portrait card" aria-expanded="false" aria-controls="hero-portrait-back">
+                            <img src="images/IMG_4693.JPG" alt="Donnie Thurman">
+                        </button>
+                        <div class="hero-portrait__face hero-portrait__back" id="hero-portrait-back" aria-hidden="true" inert>
+                            <p>Hey there! What are you looking for? Perhaps my <a href="https://song.link/s/0WAEGVylZjbe2mQ6Or6HxY" target="_blank" rel="noopener noreferrer">favorite song</a>?</p>
+                            <button type="button">Flip back to portrait</button>
+                        </div>
+                    </div>
+                </div>
                 <a class="hero-card hero-card--about" href="about.html#about">About me</a>
             </div>
 
@@ -63,13 +71,33 @@
                         </article>
                         <article class="work-project">
                             <h4 class="work-project__title">Dr. Paul Spruell EWU - Commemorative T-shirt</h4>
-                            <div class="work-placeholder-grid work-placeholder-grid--branding">
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Logo image placeholder"></div><figcaption>Logo</figcaption></figure>
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Mock-up image placeholder"></div><figcaption>Mock-up</figcaption></figure>
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Additional mock-up image placeholder"></div></figure>
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Guidelines image placeholder"></div><figcaption>Guidelines</figcaption></figure>
+                            <div class="work-media-gallery">
+                                <div class="work-media-grid">
+                                    <figure class="work-placeholder-card">
+                                        <a class="work-media-link" href="images/montserrat-front-graphic%20copy.png" data-lightbox="image" data-lightbox-title="Commemorative T-shirt front graphic">
+                                            <img src="images/montserrat-front-graphic%20copy.png" alt="Montserrat commemorative T-shirt front graphic" loading="lazy">
+                                        </a>
+                                        <figcaption>Front Graphic</figcaption>
+                                    </figure>
+                                    <figure class="work-placeholder-card">
+                                        <a class="work-media-link" href="images/montserrat-back-graphic.png" data-lightbox="image" data-lightbox-title="Commemorative T-shirt back graphic">
+                                            <img src="images/montserrat-back-graphic.png" alt="Montserrat commemorative T-shirt back graphic" loading="lazy">
+                                        </a>
+                                        <figcaption>Back Graphic</figcaption>
+                                    </figure>
+                                </div>
+                                <a class="work-media-link work-media-link--mockup" href="Screenshot%202026-02-04%20at%204.30.17%20PM.png" data-lightbox="image" data-lightbox-title="Commemorative T-shirt mock-up">
+                                    <img src="Screenshot%202026-02-04%20at%204.30.17%20PM.png" alt="Commemorative T-shirt mock-up" loading="lazy">
+                                </a>
+                                <a class="work-media-link work-media-link--pdf work-media-guidelines" href="images/montserrat-tshirt-graphics-more-info.pdf" data-lightbox="pdf" data-lightbox-title="Commemorative T-shirt guidelines">
+                                    <span class="work-media-pdf-icon" aria-hidden="true">PDF</span>
+                                    <span>Guidelines</span>
+                                </a>
                             </div>
-                            <p class="work-read-more">Read more <span aria-hidden="true">⌄</span></p>
+                            <details class="work-read-more work-read-more--details">
+                                <summary>Read more <span aria-hidden="true">⌄</span></summary>
+                                <p>Designed a commemorative T-shirt for Dr. Paul Spruell and his EWU Biology students to celebrate their 2026 research trip to Montserrat. The front features a silhouette of the island with EWU Biology branding, while the back highlights the eight locations the students visited during their trip. I used a deep forest green color palette and bold, condensed typography to tie the designs together and create something that feels both collegiate and connected to the island's natural environment.</p>
+                            </details>
                         </article>
                         <article class="work-project">
                             <h4 class="work-project__title">Dr. Paul Spruell EWU - Lab Logo</h4>
@@ -218,5 +246,75 @@
         </nav>
         <p class="site-footer__copyright">&copy; 2026 Donnie Thurman</p>
     </footer>
+    <dialog class="media-lightbox" id="media-lightbox" aria-label="Media preview">
+        <button class="media-lightbox__close" type="button" aria-label="Close media preview">&times;</button>
+        <img class="media-lightbox__image" alt="" hidden>
+        <iframe class="media-lightbox__pdf" title="Commemorative T-shirt guidelines" hidden></iframe>
+    </dialog>
+    <script>
+        const lightbox = document.getElementById("media-lightbox");
+        const lightboxImage = lightbox.querySelector(".media-lightbox__image");
+        const lightboxPdf = lightbox.querySelector(".media-lightbox__pdf");
+
+        document.querySelectorAll("[data-lightbox]").forEach((link) => {
+            link.addEventListener("click", (event) => {
+                event.preventDefault();
+                const title = link.dataset.lightboxTitle;
+
+                if (link.dataset.lightbox === "image") {
+                    lightboxImage.src = link.href;
+                    lightboxImage.alt = title;
+                    lightboxImage.hidden = false;
+                    lightboxPdf.hidden = true;
+                    lightboxPdf.removeAttribute("src");
+                } else {
+                    lightboxPdf.src = link.href;
+                    lightboxPdf.title = title;
+                    lightboxPdf.hidden = false;
+                    lightboxImage.hidden = true;
+                    lightboxImage.removeAttribute("src");
+                }
+
+                lightbox.showModal();
+            });
+        });
+
+        lightbox.querySelector(".media-lightbox__close").addEventListener("click", () => {
+            lightbox.close();
+        });
+
+        lightbox.addEventListener("click", (event) => {
+            if (event.target === lightbox) {
+                lightbox.close();
+            }
+        });
+
+        lightbox.addEventListener("close", () => {
+            lightboxImage.removeAttribute("src");
+            lightboxPdf.removeAttribute("src");
+        });
+
+        const portraitCard = document.querySelector(".hero-portrait");
+        const portraitFront = portraitCard.querySelector(".hero-portrait__front");
+        const portraitBack = portraitCard.querySelector(".hero-portrait__back");
+        const portraitSongLink = portraitBack.querySelector("a");
+
+        function setPortraitFlipped(flipped) {
+            portraitCard.classList.toggle("is-flipped", flipped);
+            portraitFront.setAttribute("aria-expanded", String(flipped));
+            portraitFront.disabled = flipped;
+            portraitBack.inert = !flipped;
+            portraitBack.setAttribute("aria-hidden", String(!flipped));
+            (flipped ? portraitSongLink : portraitFront).focus();
+        }
+
+        portraitFront.addEventListener("click", () => setPortraitFlipped(true));
+        portraitBack.querySelector("button").addEventListener("click", () => setPortraitFlipped(false));
+        portraitBack.addEventListener("click", (event) => {
+            if (!event.target.closest("a, button")) {
+                setPortraitFlipped(false);
+            }
+        });
+    </script>
 </body>
 </html>

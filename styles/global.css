@@ -20,6 +20,9 @@ header {
 
 /* Navigation links */
 .main-nav a {
+  justify-self: center;
+  padding: 0.35em 0.9em;
+  border-radius: 999px;
   color: white;
   text-decoration: none;
   text-align: center;
@@ -28,6 +31,12 @@ header {
   font-size: 22px;
   font-weight: 300;
   text-transform: uppercase;
+  transition: background-color 400ms ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  background-color: rgba(165, 164, 159, 0.62);
 }
 
 body {
