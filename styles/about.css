@@ -40,6 +40,7 @@ body {
 .about-story-copy {
   font-size: 1.05rem;
   line-height: 1.4;
+  text-align: justify;
 }
 
 .about-intro-copy p,
@@ -81,10 +82,21 @@ body {
   scroll-margin-top: 7rem;
 }
 
-.about-image-placeholder {
-  min-height: 49rem;
+.about-story-image {
+  overflow: hidden;
+  width: 100%;
+  height: 49rem;
   border-radius: 1rem;
-  background-color: #d9d9d9;
+}
+
+.about-story-image__photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
+  transform: scale(1.15);
+  transform-origin: left center;
 }
 
 .about-story-copy h2 {
@@ -117,9 +129,9 @@ body {
     justify-self: center;
   }
 
-  .about-image-placeholder {
+  .about-story-image {
     width: min(100%, 22rem);
-    min-height: 24rem;
+    height: 24rem;
     justify-self: center;
   }
 

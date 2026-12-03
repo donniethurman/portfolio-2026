@@ -58,14 +58,9 @@
                 <a class="hero-card hero-card--about" href="about.html">About me</a>
             </div>
 
-            <a class="portfolio-link" href="#work">
-                <span class="portfolio-link__label">Portfolio</span>
-                <span class="portfolio-link__arrow" aria-hidden="true">⌄</span>
-            </a>
-            <img class="hero-ornament" id="work" src="images/dx-designs-logo-done.png" alt="" aria-hidden="true">
         </section>
 
-        <section class="work-preview">
+        <section class="work-preview" id="work">
             <h2 class="work-title">Work</h2>
             <div class="work-categories">
                 <details class="work-category" aria-labelledby="branding-title">
@@ -87,7 +82,7 @@
                         <article class="work-project">
                             <h3 class="work-project__title">Dr. Paul Spruell EWU - Commemorative T-shirt</h3>
                             <div class="work-media-gallery">
-                                <div class="work-media-grid">
+                                <div class="work-media-grid work-media-grid--three-column">
                                     <figure class="work-placeholder-card">
                                         <a class="work-media-link" href="images/montserrat-front-graphic%20copy.png" data-lightbox="image" data-lightbox-title="Commemorative T-shirt front graphic">
                                             <img src="images/montserrat-front-graphic%20copy.png" alt="Montserrat commemorative T-shirt front graphic" loading="lazy">
@@ -100,26 +95,29 @@
                                         </a>
                                         <figcaption>Back Graphic</figcaption>
                                     </figure>
+                                    <figure class="work-placeholder-card">
+                                        <a class="work-media-link work-media-link--tshirt" href="Screenshot%202026-02-04%20at%204.30.17%20PM.png" data-lightbox="image" data-lightbox-title="Commemorative T-shirt mock-up">
+                                            <img src="Screenshot%202026-02-04%20at%204.30.17%20PM.png" alt="Commemorative T-shirt mock-up" loading="lazy">
+                                        </a>
+                                        <figcaption>T-shirt mock-up</figcaption>
+                                    </figure>
                                 </div>
-                                <a class="work-media-link work-media-link--mockup" href="Screenshot%202026-02-04%20at%204.30.17%20PM.png" data-lightbox="image" data-lightbox-title="Commemorative T-shirt mock-up">
-                                    <img src="Screenshot%202026-02-04%20at%204.30.17%20PM.png" alt="Commemorative T-shirt mock-up" loading="lazy">
-                                </a>
-                                <a class="work-media-link work-media-link--pdf work-media-guidelines" href="images/montserrat-tshirt-graphics-more-info.pdf" data-lightbox="pdf" data-lightbox-title="Commemorative T-shirt guidelines">
-                                    <span class="work-media-pdf-icon" aria-hidden="true">PDF</span>
-                                    <span>Guidelines</span>
-                                </a>
                             </div>
                             <details class="work-read-more work-read-more--details">
                                 <summary>Read more <span aria-hidden="true">⌄</span></summary>
-                                <p>Designed a commemorative T-shirt for Dr. Paul Spruell and his EWU Biology students to celebrate their 2026 research trip to Montserrat. The front features a silhouette of the island with EWU Biology branding, while the back highlights the eight locations the students visited during their trip. I used a deep forest green color palette and bold, condensed typography to tie the designs together and create something that feels both collegiate and connected to the island's natural environment.</p>
+                                <p>Designed a commemorative T-shirt for Dr. Paul Spruell and Eastern Washington University's Biology students traveling to Montserrat Island for a field-research experience. The design features a silhouette of the island on the front, with a larger graphic on the back highlighting destinations the students visited during their trip. The goal was to create a wearable keepsake that connected the students to the places they explored and the research they conducted.</p>
                             </details>
+                            <a class="work-media-link work-media-link--pdf work-media-guidelines" href="images/montserrat-tshirt-graphics-more-info.pdf" data-lightbox="pdf" data-lightbox-title="Commemorative T-shirt guidelines">
+                                <span class="work-media-pdf-icon" aria-hidden="true">PDF</span>
+                                <span>Guidelines</span>
+                            </a>
                         </article>
                         <article class="work-project">
                             <h3 class="work-project__title">Dr. Paul Spruell EWU - Lab Logo</h3>
                             <div class="work-media-gallery">
-                                <div class="work-media-grid work-media-grid--lab">
+                                <div class="work-media-grid work-media-grid--three-column">
                                     <figure class="work-placeholder-card">
-                                        <a class="work-media-link" href="images/spruell-lab-logo-final-copy%283%29.png" data-lightbox="image" data-lightbox-title="Dr. Paul Spruell EWU lab logo">
+                                        <a class="work-media-link work-media-link--lab-logo" href="images/spruell-lab-logo-final-copy%283%29.png" data-lightbox="image" data-lightbox-title="Dr. Paul Spruell EWU lab logo">
                                             <img src="images/spruell-lab-logo-final-copy%283%29.png" alt="Dr. Paul Spruell EWU Fish Ecology and Conservation lab logo" loading="lazy">
                                         </a>
                                         <figcaption>Lab logo</figcaption>
@@ -138,6 +136,10 @@
                                     </figure>
                                 </div>
                             </div>
+                            <details class="work-read-more work-read-more--details">
+                                <summary>Read more <span aria-hidden="true">⌄</span></summary>
+                                <p>Designed a logo for Dr. Paul Spruell’s conservation and ecology lab, bringing together a DNA double helix and a trout to represent the intersection of genetics, biology, and aquatic ecosystems. The identity connects the lab’s scientific research with its focus on conservation and ecology, creating a recognizable mark that reflects the work being done in the field.</p>
+                            </details>
                         </article>
                     </div>
                 </details>
@@ -149,13 +151,52 @@
                         <hr class="work-category__rule">
                         <article class="work-project work-project--social">
                             <h3 class="work-project__title">EWU Design Insta - Social Media Manager</h3>
-                            <div class="work-placeholder-grid work-placeholder-grid--social">
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Social graphic placeholder"></div><figcaption>Graphic</figcaption></figure>
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Social graphic placeholder"></div></figure>
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Social graphic placeholder"></div></figure>
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Social copy placeholder"></div><figcaption>Copy</figcaption></figure>
+                            <details class="work-read-more work-read-more--details">
+                                <summary>Read more <span aria-hidden="true">⌄</span></summary>
+                                <p>As a Student Social Media Manager for EWU's Design Program, I collaborate with fellow student designers to manage and develop the program's Instagram presence. My role involves planning content, designing graphics and carousels, writing captions, and developing recurring features that highlight student work, faculty, events, opportunities, and the creative community.</p>
+                                <p>I focus on creating engaging, visually cohesive content that showcases the program's personality, encourages student participation, and helps connect current and prospective students with the design community.</p>
+                            </details>
+                            <div class="ewu-insta-grid">
+                                <figure class="ewu-insta-card">
+                                    <a class="ewu-insta-link" href="images/insta-posts/post-1/cover-intro-post.jpg" data-lightbox="image" data-lightbox-title="EWU Design Instagram - Meet the Team">
+                                        <img src="images/insta-posts/post-1/cover-intro-post.jpg" alt="Meet the EWU Design Instagram team" loading="lazy">
+                                    </a>
+                                    <figcaption>Hey designers! ⭐️ We're Donnie, Gracie & Brigid! The students behind this account for the year. We're here to spotlight the people, projects, ideas, and creative moments that make our design community what it is.</figcaption>
+                                </figure>
+                                <figure class="ewu-insta-card">
+                                    <a class="ewu-insta-link" href="images/insta-posts/post-2/halloween-hot-takes-01.png" data-lightbox="image" data-lightbox-title="EWU Design Instagram - Halloween Hot Takes">
+                                        <img src="images/insta-posts/post-2/halloween-hot-takes-01.png" alt="Halloween hot takes - classic vs modern horror movie posters" loading="lazy">
+                                    </a>
+                                    <figcaption>This week we're coming at you with a little nostalgia, a little scary, and a whole lot of good design. In honor of halloween tomorrow, we're putting classic horror movie posters head-to-head with their modern redesigns. Vote in the comments below, classic or redesign?</figcaption>
+                                </figure>
+                                <figure class="ewu-insta-card">
+                                    <a class="ewu-insta-link" href="images/insta-posts/post-3/registration-dates-DESN-INSTA-01.jpg" data-lightbox="image" data-lightbox-title="EWU Design Instagram - Registration Dates">
+                                        <img src="images/insta-posts/post-3/registration-dates-DESN-INSTA-01.jpg" alt="Eagles registration dates reminder" loading="lazy">
+                                    </a>
+                                    <figcaption>Eagles, it's almost time to register for next quarter! 🦅 Make sure to meet with your advisor and get your classes planned out before your registration date. Check the graphic to find your assigned day based on your earned credits, and be ready to register! Save this post so you don't forget your date!</figcaption>
+                                </figure>
+                                <figure class="ewu-insta-card">
+                                    <a class="ewu-insta-link" href="images/insta-posts/post-4/DESN-INTSA-hot-takes-rebrand-01.png" data-lightbox="image" data-lightbox-title="EWU Design Instagram - Hot Takes Rebranding">
+                                        <img src="images/insta-posts/post-4/DESN-INTSA-hot-takes-rebrand-01.png" alt="Hot takes - brand rebranding comparison" loading="lazy">
+                                    </a>
+                                    <figcaption>HOT TAKE: Not every rebrand is an upgrade. Some brands reinvent themselves and absolutely nail it. Others leave us wanting more... This Friday, we're comparing old and new brand logos. What's your take? Better before or after?</figcaption>
+                                </figure>
                             </div>
-                            <p class="work-read-more">Read more <span aria-hidden="true">⌄</span></p>
+                            <button class="ewu-insta-see-more" data-toggle="ewu-insta-more" aria-expanded="false">See more <span aria-hidden="true">⌄</span></button>
+                            <div class="ewu-insta-grid ewu-insta-grid--hidden" id="ewu-insta-more">
+                                <figure class="ewu-insta-card">
+                                    <a class="ewu-insta-link" href="#" data-lightbox="image" data-lightbox-title="EWU Design Instagram Post 5">
+                                        <div class="work-placeholder" role="img" aria-label="Instagram post 5"></div>
+                                    </a>
+                                    <figcaption>Post 5 caption placeholder</figcaption>
+                                </figure>
+                                <figure class="ewu-insta-card">
+                                    <a class="ewu-insta-link" href="#" data-lightbox="image" data-lightbox-title="EWU Design Instagram Post 6">
+                                        <div class="work-placeholder" role="img" aria-label="Instagram post 6"></div>
+                                    </a>
+                                    <figcaption>Post 6 caption placeholder</figcaption>
+                                </figure>
+                            </div>
                         </article>
                         <article class="work-project work-project--social">
                             <h3 class="work-project__title">Talk Fast Social - Intern/Summer Work</h3>
@@ -347,6 +388,18 @@
             lightboxImage.removeAttribute("src");
             lightboxPdf.removeAttribute("src");
         });
+
+        // EWU Instagram "See more" toggle
+        const seeMoreBtn = document.querySelector(".ewu-insta-see-more");
+        const hiddenGrid = document.getElementById("ewu-insta-more");
+
+        if (seeMoreBtn && hiddenGrid) {
+            seeMoreBtn.addEventListener("click", () => {
+                const isExpanded = seeMoreBtn.getAttribute("aria-expanded") === "true";
+                seeMoreBtn.setAttribute("aria-expanded", String(!isExpanded));
+                hiddenGrid.classList.toggle("is-visible");
+            });
+        }
 
         const portraitCard = document.querySelector(".hero-portrait");
         const portraitFront = portraitCard.querySelector(".hero-portrait__front");
