@@ -342,6 +342,20 @@ body {
   min-width: 0;
 }
 
+.ewu-insta-card--reel {
+  grid-column: 1 / -1;
+  width: min(100%, 28rem);
+  margin: 0 auto;
+}
+
+.ewu-insta-reel {
+  display: block;
+  width: 100%;
+  height: 600px;
+  border: 0;
+  border-radius: 0.45rem;
+}
+
 .ewu-insta-link {
   display: block;
   overflow: hidden;
@@ -373,6 +387,13 @@ body {
   font-size: 0.95rem;
   line-height: 1.4;
   text-align: left;
+}
+
+.ewu-insta-reel-link {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1rem auto 0;
+  transition: background-color 160ms ease, color 160ms ease;
 }
 
 .ewu-insta-see-more {
@@ -458,12 +479,14 @@ body {
   transform: translateY(4.5%) scale(1.03);
 }
 
-.work-media-link:focus-visible {
+.work-media-link:focus-visible,
+.ewu-insta-reel-link:focus-visible {
   outline: 3px solid #242424;
   outline-offset: 3px;
 }
 
-.work-media-link--pdf {
+.work-media-link--pdf,
+.ewu-insta-reel-link {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -482,7 +505,8 @@ body {
   text-decoration: none;
 }
 
-.work-media-link--pdf:hover {
+.work-media-link--pdf:hover,
+.ewu-insta-reel-link:hover {
   background: var(--color-navy);
   color: #fff;
 }
