@@ -29,10 +29,10 @@
     </div>
     <header>
         <nav class="main-nav">
-            <a href="index.html#home">HOME</a>
-            <a href="about.html#about">ABOUT ME</a>
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT ME</a>
             <a href="index.html#work">WORK</a>
-            <a href="contact.html#contact">CONTACT</a>
+            <a href="contact.html">CONTACT</a>
         </nav>
     </header>
 
@@ -42,7 +42,7 @@
             <p class="hero-tagline">Concept-driven. Detail-obsessed.</p>
 
             <div class="hero-showcase">
-                <a class="hero-card hero-card--contact" href="contact.html#contact">Contact</a>
+                <a class="hero-card hero-card--contact" href="contact.html">Contact</a>
                 <div class="hero-portrait">
                     <div class="hero-portrait__inner">
                         <button class="hero-portrait__face hero-portrait__front" type="button" aria-label="Flip portrait card" aria-expanded="false" aria-controls="hero-portrait-back">
@@ -54,17 +54,17 @@
                         </div>
                     </div>
                 </div>
-                <a class="hero-card hero-card--about" href="about.html#about">About me</a>
+                <a class="hero-card hero-card--about" href="about.html">About me</a>
             </div>
 
             <a class="portfolio-link" href="#work">
                 <span class="portfolio-link__label">Portfolio</span>
                 <span class="portfolio-link__arrow" aria-hidden="true">⌄</span>
             </a>
-            <img class="hero-ornament" src="images/dx-designs-logo-done.png" alt="" aria-hidden="true">
+            <img class="hero-ornament" id="work" src="images/dx-designs-logo-done.png" alt="" aria-hidden="true">
         </section>
 
-        <section class="work-preview" id="work">
+        <section class="work-preview">
             <h2 class="work-title">Work</h2>
             <div class="work-categories">
                 <details class="work-category" aria-labelledby="branding-title">
@@ -115,13 +115,28 @@
                         </article>
                         <article class="work-project">
                             <h3 class="work-project__title">Dr. Paul Spruell EWU - Lab Logo</h3>
-                            <div class="work-placeholder-grid work-placeholder-grid--branding">
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Logo image placeholder"></div><figcaption>Logo</figcaption></figure>
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Mock-up image placeholder"></div><figcaption>Mock-up</figcaption></figure>
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Additional mock-up image placeholder"></div></figure>
-                                <figure class="work-placeholder-card"><div class="work-placeholder" role="img" aria-label="Guidelines image placeholder"></div><figcaption>Guidelines</figcaption></figure>
+                            <div class="work-media-gallery">
+                                <div class="work-media-grid work-media-grid--lab">
+                                    <figure class="work-placeholder-card">
+                                        <a class="work-media-link" href="images/spruell-lab-logo-final-copy%283%29.png" data-lightbox="image" data-lightbox-title="Dr. Paul Spruell EWU lab logo">
+                                            <img src="images/spruell-lab-logo-final-copy%283%29.png" alt="Dr. Paul Spruell EWU Fish Ecology and Conservation lab logo" loading="lazy">
+                                        </a>
+                                        <figcaption>Lab logo</figcaption>
+                                    </figure>
+                                    <figure class="work-placeholder-card">
+                                        <a class="work-media-link" href="images/spruell-lab-hat.png" data-lightbox="image" data-lightbox-title="Dr. Paul Spruell EWU lab cap mock-up">
+                                            <img src="images/spruell-lab-hat.png" alt="Black cap with the EWU Fish Ecology and Conservation logo" loading="lazy">
+                                        </a>
+                                        <figcaption>Cap mock-up</figcaption>
+                                    </figure>
+                                    <figure class="work-placeholder-card">
+                                        <a class="work-media-link" href="images/spruell-lab-shirt.png" data-lightbox="image" data-lightbox-title="Dr. Paul Spruell EWU lab jacket mock-up">
+                                            <img src="images/spruell-lab-shirt.png" alt="Black jacket with the EWU Fish Ecology and Conservation logo" loading="lazy">
+                                        </a>
+                                        <figcaption>Jacket mock-up</figcaption>
+                                    </figure>
+                                </div>
                             </div>
-                            <p class="work-read-more">Read more <span aria-hidden="true">⌄</span></p>
                         </article>
                     </div>
                 </details>
@@ -219,8 +234,12 @@
                         </article>
                         <article class="print-project print-project--compact print-project--double">
                             <div class="print-project__images">
-                                <div class="work-placeholder work-placeholder--portrait" role="img" aria-label="Women Helping Women project image placeholder"></div>
-                                <div class="work-placeholder work-placeholder--portrait" role="img" aria-label="Give Like a Woman project image placeholder"></div>
+                                <a class="print-project__pdf" href="images/WHWF-woman-poster-final-1.pdf" data-lightbox="pdf" data-lightbox-title="Give Like a Woman poster">
+                                    <img src="images/WHWF-woman-poster-preview.png" alt="Give Like a Woman poster">
+                                </a>
+                                <a class="print-project__pdf" href="images/WHWF-thurman-SWAC.pdf" data-lightbox="pdf" data-lightbox-title="Women Helping Women Fund piece">
+                                    <img src="images/WHWF-thurman-preview.png" alt="Women Helping Women Fund print piece">
+                                </a>
                             </div>
                             <h4>Women Helping Women Fund<br>Give Like a Woman</h4>
                         </article>
@@ -252,10 +271,10 @@
     <footer class="site-footer">
         <img class="site-footer__ornament" src="images/dx-designs-logo-done.png" alt="" aria-hidden="true">
         <nav class="site-footer__nav" aria-label="Footer navigation">
-            <a href="index.html#home">Home</a>
-            <a href="about.html#about">About</a>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
             <a href="index.html#work">Work</a>
-            <a href="contact.html#contact">Contact</a>
+            <a href="contact.html">Contact</a>
             <a href="mailto:donniethurman.design@gmail.com">Email</a>
         </nav>
         <p class="site-footer__copyright">&copy; 2026 Donnie Thurman</p>

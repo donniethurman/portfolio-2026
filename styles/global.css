@@ -27,7 +27,7 @@ header {
   grid-template-columns: repeat(4, 1fr);
   align-items: center;
   background-color: var(--color-nav-surface);
-  box-shadow: 0 4px 14px rgba(36, 36, 36, 0.12);
+  border-bottom: 1px solid rgba(36, 36, 36, 0.12);
   padding: 0.85rem 2rem;
 }
 
