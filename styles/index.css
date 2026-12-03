@@ -1,7 +1,5 @@
 body {
   background-color: #f7f4ee;
-  background-image: radial-gradient(rgba(89, 77, 57, 0.045) 0.5px, transparent 0.8px);
-  background-size: 4px 4px;
   color: #242424;
 }
 
@@ -10,14 +8,15 @@ body {
 }
 
 .home-hero {
-  padding-top: 3rem;
+  padding-top: 2.7rem;
   text-align: center;
 }
 
 .hero-title {
-  margin: 0 2rem;
+  margin: 0 1.8rem;
+  color: var(--color-navy);
   font-family: "Oswald", "Arial Narrow", sans-serif;
-  font-size: clamp(3.5rem, 11.3vw, 11.25rem);
+  font-size: clamp(3.15rem, 10.17vw, 10.125rem);
   font-weight: 300;
   letter-spacing: 0.075em;
   line-height: 1.08;
@@ -25,10 +24,10 @@ body {
 }
 
 .hero-tagline {
-  margin: 0.2rem 6vw 0 0;
+  margin: 0.18rem 5.4vw 0 0;
   color: #6f6f6f;
   font-family: "Aboreto", Georgia, serif;
-  font-size: clamp(1.25rem, 3.5vw, 3.5rem);
+  font-size: clamp(1.125rem, 3.15vw, 3.15rem);
   line-height: 1.2;
   text-align: right;
   text-transform: uppercase;
@@ -37,53 +36,64 @@ body {
 .hero-showcase {
   position: relative;
   display: flex;
-  width: min(80vw, 1160px);
-  height: 410px;
+  width: min(72vw, 1044px);
+  height: 369px;
   align-items: center;
   justify-content: center;
-  margin: 5.5rem auto 0;
+  margin: 4.95rem auto 0;
 }
 
 .hero-card {
   position: absolute;
-  top: 1.25rem;
+  top: 1.125rem;
   display: flex;
   width: 52%;
-  max-width: 600px;
-  height: 315px;
+  max-width: 540px;
+  height: 284px;
   align-items: flex-end;
   box-sizing: border-box;
-  padding: 1.5rem 2rem;
-  border-radius: 2rem;
+  padding: 1.35rem 1.8rem;
+  border-radius: 1.8rem;
   background: rgba(165, 164, 159, 0.43);
   color: #171717;
   font-family: "Oswald", "Arial Narrow", sans-serif;
-  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  font-size: clamp(1.35rem, 2.25vw, 2.025rem);
   text-decoration: none;
   text-transform: uppercase;
   transition: background-color 160ms ease;
 }
 
-.hero-card:hover {
-  background: rgba(165, 164, 159, 0.62);
+.hero-card:focus-visible {
+  outline: 3px solid var(--color-navy);
+  outline-offset: 4px;
 }
 
 .hero-card--contact {
   left: 0;
   justify-content: flex-start;
+  background: rgba(var(--color-blush-rgb), 0.32);
   transform: rotate(-14deg);
+}
+
+.hero-card--contact:hover {
+  background: rgba(var(--color-blush-rgb), 0.52);
 }
 
 .hero-card--about {
   right: 0;
   justify-content: flex-end;
+  background: rgba(var(--color-powder-blue-rgb), 0.48);
   transform: rotate(14deg);
+}
+
+.hero-card--about:hover {
+  background: rgba(var(--color-powder-blue-rgb), 0.68);
 }
 
 .hero-portrait {
   position: relative;
   z-index: 1;
-  width: min(28vw, 410px);
+  width: min(25.2vw, 369px);
   aspect-ratio: 1.04;
   margin: 0;
   perspective: 1000px;
@@ -105,7 +115,7 @@ body {
   inset: 0;
   box-sizing: border-box;
   border: 2px solid #252525;
-  border-radius: 1.8rem;
+  border-radius: 1.62rem;
   backface-visibility: hidden;
 }
 
@@ -130,9 +140,9 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1.25rem;
+  gap: 1.125rem;
   overflow: hidden;
-  padding: 1.5rem;
+  padding: 1.35rem;
   transform: rotateY(180deg);
   background: #000;
   color: #fff;
@@ -142,7 +152,7 @@ body {
 
 .hero-portrait__back p {
   margin: 0;
-  font-size: clamp(1.1rem, 2vw, 1.65rem);
+  font-size: clamp(0.99rem, 1.8vw, 1.485rem);
   line-height: 1.4;
 }
 
@@ -151,7 +161,7 @@ body {
 }
 
 .hero-portrait__back button {
-  padding: 0.4rem 0.75rem;
+  padding: 0.36rem 0.675rem;
   border: 1px solid currentColor;
   border-radius: 999px;
   background: transparent;
@@ -178,27 +188,42 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.15rem;
-  margin: 0.15rem auto 0;
-  color: #171717;
+  gap: 0.135rem;
+  margin: 0.9rem auto 0;
+  color: var(--color-navy);
   font-family: "Oswald", "Arial Narrow", sans-serif;
-  font-size: 2.35rem;
+  font-size: 2.115rem;
   line-height: 1.1;
   text-decoration: none;
   text-transform: uppercase;
 }
 
-.portfolio-link span {
+.portfolio-link__label::after {
+  display: block;
+  width: 0;
+  height: 2px;
+  margin: 8px auto 0;
+  background-color: var(--color-navy);
+  content: "";
+  transition: width 250ms ease;
+}
+
+.portfolio-link:hover .portfolio-link__label::after,
+.portfolio-link:focus-visible .portfolio-link__label::after {
+  width: 100%;
+}
+
+.portfolio-link__arrow {
   font-family: Arial, sans-serif;
-  font-size: 3.5rem;
+  font-size: 3.15rem;
   line-height: 0.9;
 }
 
 .hero-ornament {
   display: block;
-  width: min(40vw, 600px);
+  width: min(36vw, 540px);
   height: auto;
-  margin: 3rem auto 0;
+  margin: 2.7rem auto 0;
   opacity: 0.38;
 }
 
@@ -235,6 +260,21 @@ body {
   list-style: none;
 }
 
+.work-category__toggle .work-title::after {
+  display: block;
+  width: 0;
+  height: 2px;
+  margin: 0 auto;
+  background-color: var(--color-navy);
+  content: "";
+  transition: width 250ms ease;
+}
+
+.work-category__toggle:hover .work-title::after,
+.work-category__toggle:focus-visible .work-title::after {
+  width: 100%;
+}
+
 .work-category__toggle::-webkit-details-marker {
   display: none;
 }
@@ -266,13 +306,13 @@ body {
   width: 94%;
   margin: 0 auto 2.5rem;
   border: 0;
-  border-top: 1px solid #777;
+  border-top: 1px solid rgba(41, 70, 143, 0.42);
 }
 
 .work-project {
   margin: 0 0 2.5rem;
   padding: 0 0 2.5rem;
-  border-bottom: 1px solid #777;
+  border-bottom: 1px solid rgba(41, 70, 143, 0.32);
 }
 
 .work-project:last-child {
@@ -286,6 +326,7 @@ body {
   font-size: clamp(1.5rem, 3.7vw, 2.5rem);
   font-weight: 300;
   line-height: 1.25;
+  color: var(--color-navy);
   text-align: center;
 }
 
@@ -544,7 +585,8 @@ body {
   width: fit-content;
   margin: 1rem auto 2rem;
   padding-bottom: 0.35rem;
-  border-bottom: 1px solid #777;
+  border-bottom: 1px solid rgba(41, 70, 143, 0.42);
+  color: var(--color-navy);
   font-family: Helvetica, Arial, sans-serif;
   font-size: clamp(2.5rem, 6vw, 4rem);
   font-weight: 400;
@@ -571,7 +613,7 @@ body {
   aspect-ratio: 0.7;
 }
 
-.print-project h5 {
+.print-project h4 {
   margin: 0;
   font-family: Helvetica, Arial, sans-serif;
   font-size: clamp(1.25rem, 3vw, 2rem);
@@ -585,7 +627,7 @@ body {
   gap: 0.75rem;
 }
 
-.print-project--signage h5 {
+.print-project--signage h4 {
   margin-bottom: 1.5rem;
   text-align: center;
 }
@@ -630,54 +672,54 @@ body {
 
 @media (max-width: 700px) {
   .home-hero {
-    padding-top: 2.5rem;
+    padding-top: 2.25rem;
   }
 
   .hero-title {
-    margin: 0 0.5rem;
-    font-size: clamp(2.7rem, 10vw, 4.5rem);
-    letter-spacing: 0.04em;
+    margin: 0 0.45rem;
+    font-size: clamp(2.43rem, 9vw, 4.05rem);
+    letter-spacing: 0.036em;
   }
 
   .hero-tagline {
-    margin-right: 1rem;
-    font-size: clamp(1rem, 4vw, 1.5rem);
+    margin-right: 0.9rem;
+    font-size: clamp(0.9rem, 3.6vw, 1.35rem);
   }
 
   .hero-showcase {
-    width: 94vw;
-    height: 340px;
-    margin-top: 3.5rem;
+    width: 84.6vw;
+    height: 306px;
+    margin-top: 3.15rem;
   }
 
   .hero-card {
-    top: 2rem;
+    top: 1.8rem;
     width: 74%;
-    height: 235px;
-    padding: 1rem;
-    border-radius: 1.25rem;
-    font-size: 1.35rem;
+    height: 212px;
+    padding: 0.9rem;
+    border-radius: 1.125rem;
+    font-size: 1.215rem;
   }
 
   .hero-portrait {
-    width: min(64vw, 310px);
+    width: min(57.6vw, 279px);
   }
 
   .hero-portrait__face {
-    border-radius: 1.25rem;
+    border-radius: 1.125rem;
   }
 
   .portfolio-link {
-    font-size: 1.8rem;
+    font-size: 1.62rem;
   }
 
-  .portfolio-link span {
-    font-size: 3rem;
+  .portfolio-link__arrow {
+    font-size: 2.7rem;
   }
 
   .hero-ornament {
-    width: 68vw;
-    margin-top: 2.5rem;
+    width: 61.2vw;
+    margin-top: 2.25rem;
   }
 
   .work-title {

@@ -7,13 +7,14 @@
 
 .contact-page h1 {
   margin: 0 0 1rem;
+  color: var(--color-navy);
   font-family: "Aboreto", Georgia, serif;
   font-size: clamp(3.5rem, 14vw, 8rem);
   font-weight: 400;
   line-height: 1.1;
 }
 
-.contact-page h3 {
+.contact-page h2 {
   margin: 0 0 1.5rem;
   font-family: "Alumni Sans SC", Helvetica, sans-serif;
   font-size: clamp(2rem, 8vw, 4rem);
@@ -35,19 +36,17 @@
   place-items: center;
 }
 
-.contact-icons > a,
-.contact-icons > svg {
+.contact-icons > a {
   transition: transform 180ms ease;
 }
 
 .contact-icons > a:hover,
-.contact-icons > a:focus-visible,
-.contact-icons > svg:hover {
+.contact-icons > a:focus-visible {
   transform: translateY(-0.2rem) scale(1.05);
 }
 
 .contact-icons > a:focus-visible svg {
-  outline: 3px solid #666;
+  outline: 3px solid var(--color-teal);
   outline-offset: 3px;
 }
 
@@ -60,8 +59,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .contact-icons > a,
-  .contact-icons > svg {
+  .contact-icons > a {
     transition: none;
   }
 }
@@ -75,7 +73,7 @@
     font-size: clamp(3rem, 16vw, 4.5rem);
   }
 
-  .contact-page h3 {
+  .contact-page h2 {
     font-size: clamp(1.8rem, 9vw, 2.5rem);
   }
 }

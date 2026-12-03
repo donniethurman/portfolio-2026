@@ -1,5 +1,4 @@
 body {
-  background-color: #f9f6f2;
   color: #171717;
   font-family: Helvetica, Arial, sans-serif;
 }
@@ -12,7 +11,7 @@ body {
 
 .about-title {
   margin: 1.25rem 0 2.5rem;
-  color: #29468f;
+  color: var(--color-navy);
   font-family: "Aboreto", Georgia, serif;
   font-size: clamp(6rem, 24vw, 14rem);
   font-weight: 400;
@@ -54,11 +53,15 @@ body {
   justify-content: center;
   gap: 0.45rem;
   margin: 1rem auto 2.25rem;
-  color: #171717;
+  color: var(--color-navy);
   font-family: "Aboreto", Georgia, serif;
   font-size: 1rem;
   text-decoration: none;
   text-transform: uppercase;
+}
+
+.about-more-link:hover {
+  color: var(--color-rose);
 }
 
 .about-more-link span {
@@ -74,7 +77,6 @@ body {
 }
 
 .about-story {
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.65fr);
   padding-top: 3rem;
   scroll-margin-top: 7rem;
 }

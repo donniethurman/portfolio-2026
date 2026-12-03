@@ -1,3 +1,14 @@
+:root {
+  --color-nav-surface: #e9e3dd;
+  --color-ink: #242424;
+  --color-navy: #29468f;
+  --color-rose: #d95f7f;
+  --color-blush-rgb: 223, 156, 156;
+  --color-teal: #4aaabd;
+  --color-powder-blue-rgb: 166, 196, 203;
+  --color-pegboard-dot: rgba(102, 102, 102, 0.4);
+}
+
 html {
   font-size: 15px; 
 }
@@ -14,8 +25,9 @@ header {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   align-items: center;
-  background-color: #666666;
-  padding: 40px;
+  background-color: var(--color-nav-surface);
+  box-shadow: 0 4px 14px rgba(36, 36, 36, 0.12);
+  padding: 0.85rem 2rem;
 }
 
 /* Navigation links */
@@ -23,7 +35,8 @@ header {
   justify-self: center;
   padding: 0.35em 0.9em;
   border-radius: 999px;
-  color: white;
+  transform: translateY(3px);
+  color: var(--color-ink);
   text-decoration: none;
   text-align: center;
 
@@ -31,26 +44,33 @@ header {
   font-size: 22px;
   font-weight: 300;
   text-transform: uppercase;
-  transition: background-color 400ms ease;
 }
 
-.main-nav a:hover,
-.main-nav a:focus-visible {
-  background-color: rgba(165, 164, 159, 0.62);
+.main-nav a::after {
+  display: block;
+  width: 0;
+  height: 2px;
+  margin: 0 auto;
+  background-color: var(--color-navy);
+  content: "";
+  transition: width 250ms ease;
+}
+
+.main-nav a:hover::after,
+.main-nav a:focus-visible::after {
+  width: 100%;
 }
 
 body {
   margin: 0;
   background-color: #F9F6F2;
-}
-
-.main-nav {
-  padding: 2.35rem 2rem;
+  background-image: radial-gradient(var(--color-pegboard-dot) 1px, transparent 1.25px);
+  background-size: 28px 28px;
 }
 
 @media (max-width: 700px) {
   .main-nav {
-    padding: 1.25rem 0.5rem;
+    padding: 0.6rem 0.5rem;
   }
 
   .main-nav a {
@@ -64,7 +84,7 @@ body {
   align-items: center;
   gap: 1.25rem;
   padding: 2.5rem 1.5rem 1.75rem;
-  border-top: 1px solid rgba(102, 102, 102, 0.25);
+  border-top: 1px solid rgba(41, 70, 143, 0.2);
   text-align: center;
 }
 
@@ -91,8 +111,19 @@ body {
   text-transform: uppercase;
 }
 
-.site-footer__nav a:hover {
-  text-decoration: underline;
+.site-footer__nav a::after {
+  display: block;
+  width: 0;
+  height: 2px;
+  margin: 0 auto;
+  background-color: var(--color-navy);
+  content: "";
+  transition: width 250ms ease;
+}
+
+.site-footer__nav a:hover::after,
+.site-footer__nav a:focus-visible::after {
+  width: 100%;
 }
 
 .site-footer__copyright {
