@@ -580,6 +580,16 @@ body {
   margin-bottom: 1.5rem;
 }
 
+.work-project__site-preview {
+  display: block;
+  width: min(100%, 48rem);
+  aspect-ratio: 16 / 10;
+  margin: 0 auto;
+  border: 1px solid rgba(36, 36, 36, 0.2);
+  border-radius: 0.45rem;
+  background: #fff;
+}
+
 .work-placeholder--wide {
   width: min(80%, 32rem);
   aspect-ratio: 2.5;
@@ -735,9 +745,12 @@ body {
   gap: 1rem 1.5rem;
 }
 
-.print-project--animation .work-placeholder {
+.print-project--animation .print-project__video {
+  display: block;
   width: 100%;
   aspect-ratio: 1.7;
+  border: 0;
+  border-radius: 0.45rem;
 }
 
 .print-project--animation h5 {
