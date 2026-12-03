@@ -7,6 +7,7 @@
   --color-teal: #4aaabd;
   --color-powder-blue-rgb: 166, 196, 203;
   --color-pegboard-dot: rgba(102, 102, 102, 0.4);
+  --color-star: #777;
 }
 
 html {
@@ -63,9 +64,64 @@ header {
 
 body {
   margin: 0;
+  position: relative;
   background-color: #F9F6F2;
   background-image: radial-gradient(var(--color-pegboard-dot) 1px, transparent 1.25px);
   background-size: 28px 28px;
+}
+
+.twinkle-background {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+body > main,
+body > footer {
+  position: relative;
+  z-index: 1;
+}
+
+.twinkle-star {
+  position: absolute;
+  color: var(--color-star);
+  font-size: 1.5rem;
+  line-height: 1;
+  animation: twinkle-star 4s ease-in-out infinite alternate;
+}
+
+.twinkle-star:nth-child(1) { top: 12%; left: 8%; }
+.twinkle-star:nth-child(2) { top: 27%; left: 83%; font-size: 1.1rem; animation-delay: -1.3s; }
+.twinkle-star:nth-child(3) { top: 44%; left: 19%; font-size: 0.9rem; animation-delay: -2.6s; }
+.twinkle-star:nth-child(4) { top: 62%; left: 91%; animation-delay: -0.8s; }
+.twinkle-star:nth-child(5) { top: 79%; left: 12%; font-size: 1.2rem; animation-delay: -2s; }
+.twinkle-star:nth-child(6) { top: 89%; left: 72%; font-size: 0.9rem; animation-delay: -3.1s; }
+.twinkle-star:nth-child(7) { top: 18%; left: 58%; font-size: 0.9rem; animation-delay: -1.7s; }
+.twinkle-star:nth-child(8) { top: 35%; left: 42%; font-size: 1.2rem; animation-delay: -2.9s; }
+.twinkle-star:nth-child(9) { top: 51%; left: 71%; font-size: 0.8rem; animation-delay: -0.5s; }
+.twinkle-star:nth-child(10) { top: 69%; left: 35%; font-size: 1rem; animation-delay: -3.4s; }
+.twinkle-star:nth-child(11) { top: 83%; left: 55%; font-size: 0.8rem; animation-delay: -1.1s; }
+.twinkle-star:nth-child(12) { top: 96%; left: 25%; font-size: 1.1rem; animation-delay: -2.3s; }
+
+@keyframes twinkle-star {
+  0% {
+    opacity: 0.1;
+    transform: scale(0.7) rotate(0deg);
+  }
+
+  100% {
+    opacity: 0.7;
+    transform: scale(1.2) rotate(25deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .twinkle-star {
+    animation: none;
+    opacity: 0.35;
+  }
 }
 
 @media (max-width: 700px) {
@@ -131,4 +187,5 @@ body {
   color: #666;
   font-size: 0.8rem;
 }
+
 
